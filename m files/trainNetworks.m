@@ -9,7 +9,7 @@ startNote(1) = .2;
 startNote(2) = 1;
 
 %Average the times from every channel (better way of doing this)
-time = (mean(mean(alldata0(:,1)) + mean(alldata1(:,1))+ mean(alldata2(:,1))+ mean(alldata3(:,1)) + mean(alldata4(:,1))+ mean(alldata5(:,1))+ mean(alldata6(:,1))+ mean(alldata7(:,1))+ mean(alldata8(:,1))+ mean(alldata9(:,1))+ mean(alldata10(:,1))+ mean(alldata11(:,1))+ mean(alldata12(:,1))+ mean(alldata13(:,1))+ mean(alldata14(:,1))+ mean(alldata15(:,1))));
+time = mean([mean(alldata0(:,1)), mean(alldata1(:,1)), mean(alldata2(:,1)), mean(alldata3(:,1)), mean(alldata4(:,1)), mean(alldata5(:,1)), mean(alldata6(:,1)), mean(alldata7(:,1)), mean(alldata8(:,1)), mean(alldata9(:,1)), mean(alldata10(:,1)), mean(alldata11(:,1)), mean(alldata12(:,1)), mean(alldata13(:,1)), mean(alldata14(:,1)), mean(alldata15(:,1))]);
 
 %time = mean(alldata0(:,1));
 c10time = 0;

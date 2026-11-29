@@ -74,7 +74,7 @@ gSKey = gS + c + dS;
 aKey = a + cS + e;
 aSKey = aS + d + f;
 bKey = b + dS + fS;
-keyID = max(cKey + cSKey + dKey + dSKey + eKey + fKey + fSKey + gKey + gSKey + aKey + aSKey + bKey);
+keyID = max([cKey, cSKey, dKey, dSKey, eKey, fKey, fSKey, gKey, gSKey, aKey, aSKey, bKey]);
 
 % convert key to a number = key mod 12
 if keyID == cKey
