@@ -5,8 +5,7 @@ noteVector = zeros(1,9);
 note = input(3);
 
 %mod 12 results to find note degree
-noteID = mod(note,12);
-noteID = noteID - key;
+noteID = mod(note - key, 12);
 
 % if offkey note - put in key
     % if in key, set it to a degree

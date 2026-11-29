@@ -38,7 +38,7 @@ output4 = alldata4;
 output4(row,:) = [];
 net4 = train(net4, input4', output4');
 
-inpu5 = alldata5;
+input5 = alldata5;
 input5(1,:) = [];
 output5 = alldata5;
 [row, col] = size(alldata5);

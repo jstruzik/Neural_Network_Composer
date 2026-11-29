@@ -51,7 +51,7 @@ for i = 1:row
     %column 6 = endtime (Start + time)
     midiRow(6) = midiRow(5) + time;
     % if the last note hasnt ended yet, dont put a new one
-    if i > 1 && midiMatrix(i-1,6) < midiRow(5)
+    if i == 1 || midiMatrix(i-1,6) < midiRow(5)
         midiMatrix(i,:) = midiRow;
     end
 end
